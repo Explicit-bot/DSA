@@ -49,7 +49,7 @@ bool detectCycleOptimal(Node* head){
     Node* slow=head;
     Node* fast=head;
     
-    while(fast->next!=nullptr && fast!=nullptr){
+    while(fast!=nullptr && fast->next!=nullptr){
         slow=slow->next;
         fast=fast->next->next;
 
