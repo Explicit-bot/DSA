@@ -30,6 +30,9 @@ Node* ConvertArr2LL(vector<int> nums){
     return head;
 }
 
+//Brute
+//First count no. of nodes then delete the middle
+
 //Optimal
 Node* deleteMiddle(Node* head){
     if (head == nullptr || head->next == nullptr) {
