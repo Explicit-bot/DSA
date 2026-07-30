@@ -34,11 +34,7 @@ Node* ConvertArr2LL(vector<int> nums){
 //Count total nodes and delete (total-n)th node from begining
 
 //Optimal
-Node* RemoveNthFromEnd(Node* head, int n){
-    if(head == nullptr || head->next=nullptr){
-        return nullptr;
-    }
-}
+
 
 
 int main(){
