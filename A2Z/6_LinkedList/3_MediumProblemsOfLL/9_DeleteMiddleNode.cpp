@@ -39,6 +39,7 @@ Node* deleteMiddle(Node* head){
         return NULL;
     }
 
+
     Node* slow = head;
     Node* fast = head->next->next;
 
