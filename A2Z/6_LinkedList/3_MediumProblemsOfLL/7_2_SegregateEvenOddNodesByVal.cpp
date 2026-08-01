@@ -53,7 +53,6 @@ Node* SegregatetoOddEVen(Node* head) {
     }
 
     evenTail->next = oddHead->next;
-
     return evenHead->next;
 }
 
