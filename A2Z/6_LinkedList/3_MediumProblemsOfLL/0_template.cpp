@@ -17,7 +17,6 @@ class Node{
         }
 };
 
-
 //Convert Array to Linked List
 Node* ConvertArr2LL(vector<int> nums){
     Node* head=new Node(nums[0]);
