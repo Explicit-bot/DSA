@@ -4,6 +4,7 @@
 #include <numeric>
 using namespace std;
 
+
 //Brute
 int commonFactors(int a, int b) {
     int ans = 0;
