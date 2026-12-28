@@ -102,7 +102,7 @@ E.g:
 -----------------------------------------------------------------------------------------
 
 C. Floating Point Datatypes
-Used for decimal numbers and exponentials.
+Used for decimal numbers and exponential.
 
 E.g:
     float price = 10.5;
