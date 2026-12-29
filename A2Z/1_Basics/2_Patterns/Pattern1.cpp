@@ -11,14 +11,16 @@ for example N=5
 #include <iostream>
 using namespace std;
 
+
 void pattern1(int n){
-    for(int i{};i<n;++i){
-        for(int j{};j<i+1;++j){
-            cout<<i+1<<" ";
+    for (int i = 0; i < n; ++i) {
+        for (int j = 0; j <= i; ++j) {
+            cout<<i+1;
         }
-        cout<<"\n";
+        cout << "\n";
     }
 }
+
 
 int main(){
     int N;
